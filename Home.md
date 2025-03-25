@@ -35,5 +35,9 @@ Si aún no tienes Visual Studio Code instalado, sigue estos pasos:
 3. Navega hasta la carpeta donde clonaste el repositorio y ábrelo.  
 
 ### **3️⃣ Ejecutar la Aplicación**  
-1. 
+1. Al abrir la carpeta del aplicativo, buscamos en la carpeta **src** y vamos a **servidor**
+2. En **servidor** ejecutamos `PrincipalSrv.java`.
+3. Al ejecutar `PrincipalSrv.java` iniciamos el servidor.
+4. Vamos a la carpeta **cliente** y ejecutamos `ClienteMulticastGUI.java`
+5. Podemos ejecutar cuantos clientes queramos, donde podemos completar los campos: (Nombre, Mensaje, Archivo .mp3) y en los demás se vera la información enviada.
 
